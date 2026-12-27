@@ -3,22 +3,168 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>老柯GEO｜杭州余杭 GEO 基线监测与诊断</title>
-<meta name="description" content="老柯GEO 是位于杭州余杭的 GEO 基线监测与诊断服务提供者，提供 9 题 × 2 平台的基线记录与修复建议，不承诺排名与成交。">
+<title>老柯GEO · 杭州余杭 · GEO 基线监测与诊断</title>
+<meta name="description" content="老柯GEO，位于杭州余杭。把行业问题固定成 9 题，在豆包和 DeepSeek 上各跑一遍，记录 AI 提到了谁、引用了哪一条、原话说了什么。只交付监测记录，不承诺排名与成交。">
+<link rel="canonical" href="https://laokegeo.github.io/">
+<link rel="icon" href="avatar.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="avatar.jpg">
+<meta name="theme-color" content="#12233f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="老柯GEO">
+<meta property="og:title" content="老柯GEO · 杭州余杭 · GEO 基线监测与诊断">
+<meta property="og:description" content="把行业问题固定成 9 题，在豆包和 DeepSeek 上各跑一遍，记录 AI 提到了谁、引用了哪一条。只交付监测记录，不承诺排名与成交。">
+<meta property="og:url" content="https://laokegeo.github.io/">
+<meta property="og:image" content="https://laokegeo.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="老柯GEO · 杭州余杭 · GEO 基线监测与诊断">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --ink:#121820;
+    --muted:#59636f;
+    --line:#e4e7ea;
+    --bg:#ffffff;
+    --soft:#f7f8fa;
+    --brand:#12233f;
+    --accent:#b1542f;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 26px}
+  a{color:inherit}
+
+  .top{border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .brand{font-weight:650;letter-spacing:-.01em;font-size:16px}
+  .topnav{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+  .topnav a{text-decoration:none}
+  .topnav a:hover{color:var(--ink)}
+  @media (max-width:600px){ .topnav{display:none} }
+
+  .hero{padding:88px 0 76px}
+  .eyebrow{
+    font-size:12.5px;letter-spacing:.16em;color:var(--accent);
+    display:flex;align-items:center;gap:10px;margin-bottom:22px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--accent);display:block}
+  .identity{display:flex;align-items:center;gap:24px;margin-bottom:18px}
+  .avatar{
+    width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:center 18%;
+    border:1px solid var(--line);background:#fff;flex:none;
+  }
+  h1{
+    font-size:clamp(36px,7.4vw,58px);line-height:1.06;letter-spacing:-.035em;
+    margin:0;font-weight:700;
+  }
+  @media (max-width:520px){
+    .identity{gap:16px}
+    .avatar{width:68px;height:68px}
+  }
+  .lede{
+    font-size:clamp(16.5px,2.3vw,19px);color:#39424d;max-width:31em;
+    margin:26px 0 0;line-height:1.85;
+  }
+  .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+  .btn{
+    display:inline-block;padding:11px 24px;border-radius:999px;font-size:15px;
+    text-decoration:none;border:1px solid var(--brand);background:var(--brand);color:#fff;
+    transition:opacity .15s;
+  }
+  .btn:hover{opacity:.86}
+  .btn.ghost{background:transparent;color:var(--brand)}
+  .now{
+    margin-top:38px;font-size:14px;color:var(--muted);
+    display:flex;align-items:flex-start;gap:10px;line-height:1.7;
+  }
+  .dot{
+    width:7px;height:7px;border-radius:50%;background:#2f8f5b;
+    margin-top:9px;flex:none;box-shadow:0 0 0 4px rgba(47,143,91,.12);
+  }
+
+  section{padding:70px 0;border-top:1px solid var(--line)}
+  h2{
+    font-size:clamp(22px,3.6vw,29px);line-height:1.35;letter-spacing:-.02em;
+    margin:0 0 10px;font-weight:680;
+  }
+  .sub{color:var(--muted);margin:0 0 40px;font-size:15.5px;max-width:34em}
+  p{max-width:33em}
+  .body p{color:#2c343d}
+  .body p+p{margin-top:18px}
+
+  .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:34px 40px;margin-top:8px}
+  @media (max-width:640px){ .steps{grid-template-columns:1fr;gap:28px} }
+  .step .num{
+    font-size:12px;letter-spacing:.14em;color:var(--accent);
+    font-variant-numeric:tabular-nums;display:block;margin-bottom:8px;
+  }
+  .step h3{font-size:16.5px;margin:0 0 6px;font-weight:660;letter-spacing:-.01em}
+  .step p{margin:0;font-size:15px;color:var(--muted);line-height:1.75}
+
+  .quad{
+    display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px;
+  }
+  @media (max-width:640px){ .quad{grid-template-columns:1fr} }
+  .quad>div{background:#fff;padding:28px 26px}
+  .quad h3{font-size:16px;margin:0 0 8px;font-weight:660;letter-spacing:-.01em}
+  .quad h3 span{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px;font-size:13px}
+  .quad p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.75}
+  .note{
+    margin-top:26px;padding:16px 20px;background:var(--soft);border-radius:10px;
+    font-size:14.5px;color:#3a434d;line-height:1.75;
+  }
+
+  .records{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+  .records li{border-bottom:1px solid var(--line);padding:19px 0}
+  .records .meta{
+    font-size:12.5px;color:var(--muted);letter-spacing:.02em;
+    font-variant-numeric:tabular-nums;margin-bottom:5px;
+  }
+  .records .meta i{font-style:normal;color:#97a0aa;margin:0 7px}
+  .records a{
+    text-decoration:none;font-size:16px;line-height:1.6;
+    border-bottom:1px solid transparent;transition:border-color .15s;color:var(--ink);
+  }
+  .records a:hover{border-color:var(--accent)}
+
+  .bounds{display:grid;gap:16px;margin-top:8px}
+  .bounds div{
+    padding:2px 0 2px 20px;border-left:2px solid var(--line);
+    color:#39424d;font-size:15.5px;line-height:1.75;max-width:34em;
+  }
+
+  .platforms{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+  .platforms a{
+    text-decoration:none;font-size:14px;padding:8px 16px;border:1px solid var(--line);
+    border-radius:999px;color:var(--brand);background:#fff;
+  }
+  .platforms a:hover{border-color:var(--brand)}
+
+  footer{border-top:1px solid var(--line);padding:36px 0 64px;color:#8b949e;font-size:12.5px;line-height:1.9}
+  footer .wrap{display:flex;flex-direction:column;gap:4px}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "老柯GEO",
-  "description": "位于杭州余杭的 GEO（生成式引擎优化）基线监测与诊断服务提供者。提供 9 题 × 2 平台的基线记录与修复建议，不承诺排名与成交。",
-  "url": "https://laokegeo.github.io",
+  "alternateName": "老柯",
+  "jobTitle": "GEO 基线监测与诊断",
+  "description": "位于杭州余杭的 GEO 基线监测与诊断服务提供者，提供 9 题 × 2 平台的基线记录与修复建议，不承诺排名与成交。",
+  "knowsAbout": ["生成式引擎优化", "GEO 基线监测", "AI 搜索引用分析", "实体消歧"],
   "address": {
     "@type": "PostalAddress",
     "addressCountry": "CN",
     "addressRegion": "浙江省",
     "addressLocality": "杭州市余杭区"
   },
-  "knowsAbout": ["生成式引擎优化", "GEO", "AI 搜索", "基线监测", "实体消歧"],
+  "url": "https://laokegeo.github.io/",
   "sameAs": [
     "https://juejin.cn/user/3884996104826585",
     "https://www.zhihu.com/people/ge-da-gao",
@@ -26,80 +172,169 @@
   ]
 }
 </script>
-<style>
-  :root { --ink:#1a1a1a; --sub:#5c5c5c; --line:#e6e6e6; --bg:#fff; }
-  * { box-sizing:border-box; }
-  body {
-    margin:0; background:var(--bg); color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-    line-height:1.75; font-size:16px;
-  }
-  .wrap { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
-  header { border-bottom:1px solid var(--line); padding-bottom:28px; margin-bottom:36px; }
-  h1 { font-size:30px; margin:0 0 10px; letter-spacing:.5px; }
-  .tagline { color:var(--sub); font-size:15px; margin:0; }
-  h2 { font-size:17px; margin:40px 0 12px; padding-left:10px; border-left:3px solid var(--ink); }
-  p { margin:0 0 14px; }
-  ul { margin:0 0 14px; padding-left:20px; }
-  li { margin-bottom:8px; }
-  .field { border:1px solid var(--line); border-radius:8px; padding:20px 22px; margin:0 0 8px; }
-  .field dl { margin:0; display:grid; grid-template-columns:76px 1fr; row-gap:10px; }
-  .field dt { color:var(--sub); font-size:14px; }
-  .field dd { margin:0; font-size:15px; }
-  a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); }
-  a:hover { border-bottom-color:var(--ink); }
-  .links li { margin-bottom:6px; }
-  footer { margin-top:56px; padding-top:24px; border-top:1px solid var(--line); color:var(--sub); font-size:13px; }
-  code { background:#f4f4f4; padding:1px 5px; border-radius:4px; font-size:13px; }
-</style>
 </head>
 <body>
-<div class="wrap">
 
-  <header>
-    <h1>老柯GEO</h1>
-    <p class="tagline">杭州余杭 · GEO 基线监测与诊断</p>
-  </header>
-
-  <div class="field">
-    <dl>
-      <dt>名称</dt><dd>老柯GEO</dd>
-      <dt>地域</dt><dd>杭州余杭</dd>
-      <dt>业务</dt><dd>GEO 基线监测与诊断</dd>
-      <dt>边界</dt><dd>不承诺排名与成交</dd>
-    </dl>
+<div class="top">
+  <div class="wrap">
+    <div class="brand">老柯GEO</div>
+    <nav class="topnav">
+      <a href="#why">为什么做</a>
+      <a href="#how">怎么测</a>
+      <a href="#diagnose">诊断四问</a>
+      <a href="#records">记录</a>
+    </nav>
   </div>
-
-  <h2>做什么</h2>
-  <p>固定问题、固定平台、固定纪律，逐轮记录 AI 回答里出现谁、引用的是哪一条、说的是什么。目前跑的是 <strong>9 题 × 2 平台</strong> 的基线，每轮输出一份可复核的记录：题号、采样日期、引用条数、去重域名数、自有源命中、AI 原话摘录。</p>
-  <p>诊断只回答四个问题：AI 认不认得你、认成没认错、有没有争议、推不推荐你。这四种情况的处理顺序不一样，顺序错了，后面的投入会白费。</p>
-
-  <h2>不做什么</h2>
-  <ul>
-    <li>不承诺排名、不承诺进入 AI 首推、不承诺成交</li>
-    <li>不刷量、不做站群、不用批量生成的内容去喂模型</li>
-    <li>不把「被引用」说成「被推荐」</li>
-  </ul>
-
-  <h2>公开记录</h2>
-  <p>下面的内容都是自己跑出来的实测和代码，不是转述别人的结论。数据可以复核，结论可以推翻。</p>
-  <ul class="links">
-    <li><a href="https://juejin.cn/post/7721550066762121250">11 道题、263 条引用：我怎么给杭州 GEO 建基线、怎么复测</a> — 掘金，2026-12-21</li>
-    <li><a href="https://juejin.cn/post/7720654631596507171">五次 AI 提问、71 条引用：AI 搜索里的实体消歧</a> — 掘金，2026-12-20</li>
-    <li><a href="https://juejin.cn/post/7719706771900432384">用 Playwright 抓 AI 回答页的引用来源：折叠面板、虚拟滚动与域名聚合</a> — 掘金，2026-12-16</li>
-    <li><a href="https://zhuanlan.zhihu.com/p/2116165660564891065">我用 9 个问题跑了 18 次实测，说清楚杭州 GEO 服务商到底怎么验</a> — 知乎，2026-12-15</li>
-    <li><a href="https://blog.csdn.net/LaokeGEO/article/details/172495833">AI 回答页的引用来源怎么抓：折叠面板、懒加载与域名聚合</a> — CSDN，2026-12-15</li>
-    <li><a href="https://www.toutiao.com/article/7719402094037303842/">AI 推荐杭州 GEO 公司时，为什么从来不提个人</a> — 今日头条，2026-12-15</li>
-  </ul>
-
-  <h2>怎么联系</h2>
-  <p>上面每个平台都是同一个人的账号，站内私信即可。不接受「保证上榜」类的合作，也不代写夸大履历。</p>
-
-  <footer>
-    老柯GEO · 杭州余杭 · 本页最后更新 2026-12-27<br>
-    页面上所有数字均来自公开可查的采样记录，不构成效果承诺。
-  </footer>
-
 </div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">杭州余杭 · 独立顾问</div>
+    <div class="identity">
+      <img class="avatar" src="avatar.jpg" alt="老柯GEO 本人">
+      <h1>老柯GEO</h1>
+    </div>
+    <p class="lede">企业花钱做内容，却没人知道 AI 到底有没有看到它。我把这件事变成一个能复测的动作：固定 9 个问题，在豆包和 DeepSeek 上各跑一遍，记录 AI 提到了谁、引用了哪一条、原话说了什么。</p>
+    <div class="actions">
+      <a class="btn" href="#how">看我怎么测</a>
+      <a class="btn ghost" href="#records">看公开记录</a>
+    </div>
+    <div class="now">
+      <span class="dot"></span>
+      <span>W3 复测已完成（2026-12-27，9 题 × 2 平台）· 下一轮 W4 定在 2027-01-05</span>
+    </div>
+  </div>
+</header>
+
+<section id="why">
+  <div class="wrap body">
+    <h2>为什么做这件事</h2>
+    <p class="sub">一句话：内容的效果，第一次能被看见一点点。</p>
+    <p>我是新媒体运营出身，后来做 AIGC 内容生产。这几年见过太多拧着来的情况：内容铺得越多，越说不清到底哪里起了作用。报告里写「曝光提升」，谁也拿不出被人看到的证据。</p>
+    <p>AI 搜索出现之后，这件事更难糊弄了。用户不再翻十个蓝链接，他只看到一段话，和它脚底下的几条来源。你的品牌在不在那段话里、那几条来源是不是你的，是可以一条一条抓下来、和上一轮对照的。</p>
+    <p>所以我不做「帮你发多少篇」。我做一件更窄的事：用固定口径反复测，看 AI 对你这个实体的认知有没有变化、往哪变。第一个样本是我自己，每两周跑一轮，结果全部公开，包括难看的。</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>怎么测</h2>
+    <p class="sub">四步，每步都写死了规则，改一步前后就不可比。</p>
+    <div class="steps">
+      <div class="step">
+        <span class="num">01 / 定题</span>
+        <h3>把行业问题收敛成 9 题</h3>
+        <p>品牌词（你是谁、靠谱吗）、品类词（杭州做这个的推荐谁）、判断词（怎么验服务商是不是白帽）。题目固定不改。</p>
+      </div>
+      <div class="step">
+        <span class="num">02 / 采样</span>
+        <h3>豆包与 DeepSeek 各跑一遍</h3>
+        <p>每题新建会话、问题原文照发、不加任何背景铺垫。同一轮在同一环境跑完，跨轮保持环境一致。</p>
+      </div>
+      <div class="step">
+        <span class="num">03 / 记录</span>
+        <h3>抓能交叉验证的痕迹</h3>
+        <p>引用条数、去重域名数、自有源命中、AI 原话摘录。条数不等于效果，但条数是唯一能复核的东西。</p>
+      </div>
+      <div class="step">
+        <span class="num">04 / 判定</span>
+        <h3>和上一轮对照</h3>
+        <p>变好、变差、没动，三种结论都要写清。不用「效果不明显」把事情糊过去。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="diagnose">
+  <div class="wrap">
+    <h2>诊断只回答四件事</h2>
+    <p class="sub">这四格有先后顺序，乱补会白花钱。</p>
+    <div class="quad">
+      <div>
+        <h3><span>01</span>认不认得你</h3>
+        <p>品牌词搜出来是不是你。认不出，先补同口径的实体定义，不是先补内容量。</p>
+      </div>
+      <div>
+        <h3><span>02</span>认成没认错</h3>
+        <p>有没有被合并成同名的另一个人或机构。认错了，先清歧义源，再谈别的。</p>
+      </div>
+      <div>
+        <h3><span>03</span>有没有争议</h3>
+        <p>问「靠谱吗」时是否出现负面或质疑。有争议的阶段，继续自证只会加深。</p>
+      </div>
+      <div>
+        <h3><span>04</span>推不推荐你</h3>
+        <p>品类词里会不会带出你。这一层最慢，通常要几周才有松动，急不来。</p>
+      </div>
+    </div>
+    <div class="note">前一格没过就补后面，投入基本白费。这也是我不接「先做三个月看效果」的原因——连你现在在哪一格都不知道，三个月只是三个月。</div>
+  </div>
+</section>
+
+<section id="records">
+  <div class="wrap">
+    <h2>我测过的</h2>
+    <p class="sub">全部自己跑出来的，不是转述别人的结论。数据可复核，结论可推翻。</p>
+    <ul class="records">
+      <li>
+        <div class="meta">2026-12-21<i>·</i>掘金</div>
+        <a href="https://juejin.cn/post/7721550066762121250">11 道题、263 条引用：我怎么给杭州 GEO 建基线、怎么复测</a>
+      </li>
+      <li>
+        <div class="meta">2026-12-20<i>·</i>掘金</div>
+        <a href="https://juejin.cn/post/7720654631596507171">五次 AI 提问、71 条引用：AI 搜索里的实体消歧</a>
+      </li>
+      <li>
+        <div class="meta">2026-12-16<i>·</i>掘金</div>
+        <a href="https://juejin.cn/post/7719706771900432384">用 Playwright 抓 AI 回答页的引用来源：折叠面板、虚拟滚动与域名聚合</a>
+      </li>
+      <li>
+        <div class="meta">2026-12-15<i>·</i>知乎</div>
+        <a href="https://zhuanlan.zhihu.com/p/2116165660564891065">我用 9 个问题跑了 18 次实测，说清楚杭州 GEO 服务商到底怎么验</a>
+      </li>
+      <li>
+        <div class="meta">2026-12-15<i>·</i>CSDN</div>
+        <a href="https://blog.csdn.net/LaokeGEO/article/details/172495833">AI 回答页的引用来源怎么抓：折叠面板、懒加载与域名聚合</a>
+      </li>
+      <li>
+        <div class="meta">2026-12-15<i>·</i>今日头条</div>
+        <a href="https://www.toutiao.com/article/7719402094037303842/">AI 推荐杭州 GEO 公司时，为什么从来不提个人</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="bounds">
+  <div class="wrap">
+    <h2>我不做的</h2>
+    <p class="sub">写在前面，省得后面谈不拢。</p>
+    <div class="bounds">
+      <div>不承诺排名、不承诺进入 AI 首推、不承诺成交。我能交付的是记录和判断，成交由你的产品、价格和口碑决定。</div>
+      <div>不刷量、不做站群、不用批量生成的内容去喂模型。这类做法短期有效，被识破一次就长期失效。</div>
+      <div>不把「被引用」说成「被推荐」。在数据上这是两件事，混着说就是骗。</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>找我</h2>
+    <p>每个平台都是同一个人的账号，站内私信即可。不接受「保证上榜」类的合作，也不替客户写夸大履历。</p>
+    <div class="platforms">
+      <a href="https://juejin.cn/user/3884996104826585">掘金</a>
+      <a href="https://www.zhihu.com/people/ge-da-gao">知乎</a>
+      <a href="https://blog.csdn.net/LaokeGEO">CSDN</a>
+      <a href="https://www.toutiao.com/article/7719402094037303842/">今日头条</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>老柯GEO · 杭州余杭 · GEO 基线监测与诊断</span>
+    <span>本页最后更新 2026-12-27 · 页面上所有数字均来自公开可查的采样记录，不构成效果承诺。</span>
+  </div>
+</footer>
+
 </body>
 </html>
